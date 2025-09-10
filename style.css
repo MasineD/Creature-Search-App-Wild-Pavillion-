@@ -1,0 +1,94 @@
+/* ===========Colors used in styling============ */
+:root {
+    --background-color: #f0f0f0;
+    --primary-color: #4CAF50;
+    --secondary-color: #f44336;
+    --text-color: #333;
+    --border-color: #ccc;
+}
+body{
+    /* display: flex;
+    align-items: center;
+    justify-content: center; */
+    padding: 0;
+    margin: 0;
+    background-image: url('backgroundImages/backImage.png');
+    background-size: cover;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    color: var(--border-color);
+}
+#appName{
+    color: var(--text-color);
+    font-size: 50px;
+    justify-self: center;
+}
+/* ==========Styling the search container============== */
+.inputContainer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 2vh;
+    gap: 2vw;
+}
+#search-input, #search-button{
+    height: 3.5vh;
+    border: none;
+    border-radius: 5px;
+}
+#search-input {
+    padding-left: 15px;
+    flex-grow: 0.5;
+}
+#search-button {
+    background-color: aquamarine;
+    color: black;
+    cursor: pointer;
+    padding: 0 15px;
+}
+#search-button:hover {
+    transform: scale(1.05);
+    background-color: orangered;
+    color: white;
+}
+#creature-name, #creature-id {
+    display: inline-block;
+}
+#height, #weight{
+    display: inline-block;
+    margin-right: 1vw;
+}
+#search-container {
+    background-color: transparent;
+    backdrop-filter: blur(2.5px);
+    border: 1px solid var(--border-color);
+    border-radius: 5px;
+    padding: 20px;
+    width: 40vw;
+    height: 70vh;
+    margin: 20px auto;
+    box-shadow: 5px 5px 10px orangered;
+}
+.tableContainer{
+    margin: 10px 0;
+    padding: 10px;
+    border: 1px solid var(--border-color);
+    border-radius: 5px;
+    /* background-color: rgba(255, 255, 255, 0.8); */
+    height: 30vh;
+}
+table{
+    width: 100%;
+    border-collapse: collapse;
+    /* background-color: aquamarine; */
+    /* border: 1px solid var(--border-color); */
+    border-radius: 5px;
+    height: 100%;
+}
+th{
+    font-size: 20px;
+}
+th,td{
+    border: 1px solid rgba(255,255, 255, 0.2);
+    padding-left: 10px;
+}
