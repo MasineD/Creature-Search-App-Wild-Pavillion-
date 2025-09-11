@@ -92,3 +92,15 @@ th,td{
     border: 1px solid rgba(255,255, 255, 0.2);
     padding-left: 10px;
 }
+/* =========Adding media queries for responsiveness========== */
+/* =========Adding media queries for responsiveness========== */
+@media screen and (max-width: 850px) {
+    .inputContainer {
+        flex-direction: column;
+    }
+    .tableContainer {
+        height: 20vh;
+        overflow-y: scroll;
+        scrollbar-width: thin;
+    }
+}
